@@ -9,13 +9,12 @@
 ## DEMO Parameters
 |  Parameter | Value  |
 |---|---|
-|  BASE | https://tsp.demo.sk.ee/mid-api |
-|  Certificate initiation | BASE/certificate |
-|  Certificate status | BASE/certificate/session/:sessionId |
-|  Signature session initiation | BASE/signature |
-|  Signature status | BASE/signature/session/:sessionId |
-|  Authentication session initiation | BASE/authentication |
-|  Authentication  status | BASE/authentication/session/:sessionId |
+|  BASE URL | https://tsp.demo.sk.ee/mid-api |
+|  relyingPartyUUID | 00000000-0000-0000-0000-000000000000 |
+|  relyingPartyName | DEMO |
+| API documentation | https://github.com/SK-EID/MID |
+
+LIVE MID Certificates should be uploaded to DEMO from: https://demo.sk.ee/MIDCertsReg/
 
 ## Test numbers for automated testing
 |  phoneNumber | nationalIdentityNumber | Expected result | 
