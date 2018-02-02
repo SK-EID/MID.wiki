@@ -1,5 +1,4 @@
-There will be a major changes in provision of Lithuanian Mobile-ID service. Starting from spring 2018 (March the earliest) SK ID Solutions will be the partner for Lithuanian mobile operators in providing Mobile-ID service. 
-For a limited period there will be two different Mobile-IDs available on the market: current service issued by RC and new Mobile-ID issued by SK. SK is able to support new and old solution in parallel.
+Starting from spring 2018 (March the earliest) SK ID Solutions will be the partner for Lithuanian mobile operators in providing Mobile-ID service. For a limited period there will be two different Mobile-IDs available on the market: current service issued by RC and new Mobile-ID issued by SK. SK is able to support new and old solution in parallel.
 
 Mobile-ID provided by SK meets the requirements for qualified electronic signature. A qualified electronic signature has the equivalent legal effect of a handwritten signature.
 
@@ -42,15 +41,15 @@ Example of end-user's certificate's Subject Distinguished Name:
 
 _C = LT_
 
-_CN = BUTKUS,MINDAUGAS,PNOLT- 37101010033_
+_CN = BUTKUS,MINDAUGAS,PNOLT-37101010033_
 
 _GN = MINDUGAS_
 
 _SN = BUTKUS_
 
-_serialNumber = PNOLT-47101010033_
+_serialNumber = PNOLT-37101010033_
 
-Serial Number (S) is certificate holder's personal identity code as specified in clause 5.1.3 of ETSI EN 319 412-1. Example: PNOLT- 47101010033
+Serial Number (S) is certificate holder's personal identity code as specified in clause 5.1.3 of ETSI EN 319 412-1.
 
 * There is no O and OU fields in the Subject.
 
