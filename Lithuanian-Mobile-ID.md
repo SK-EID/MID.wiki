@@ -58,6 +58,10 @@ Serial Number (S) is certificate holder's personal identity code as specified in
 
 Although for each end-user has generated 2 pair of certificates, the recommendation is always use ECC (Elliptic Curve Cryptography) certificates. There are some known limitations for ECC certificates ie old .DDOC signature format do not support ECC.
 
+**Support**
+
+If you have any technical questions please contact support@sk.ee
+
 **Pricing**
 * The usage of DigiDocService API is part of the Validity Confirmation Service and provided according to General Terms of Subscriber Agreement - https://sk.ee/upload/files/General_Terms_of_Subscriber_Agreement_3_0.pdf. 
 * The price list is available here https://www.sk.ee/en/services/pricelist/certificate-validation-services
@@ -66,3 +70,7 @@ Although for each end-user has generated 2 pair of certificates, the recommendat
 **Production**
 
 Production access could be requested [www.sk.ee](www.sk.ee).
+
+**Sales**
+
+Business related questions please contact our sales team: sales@sk.ee
