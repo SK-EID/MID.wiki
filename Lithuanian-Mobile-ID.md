@@ -63,8 +63,7 @@ Although for each end-user has generated 2 pair of certificates, the recommendat
 If you have any technical questions please contact support@sk.ee
 
 **Pricing**
-* The usage of DigiDocService API is part of the Validity Confirmation Service and provided according to General Terms of Subscriber Agreement - https://sk.ee/upload/files/General_Terms_of_Subscriber_Agreement_3_0.pdf. 
-* The price list is available here https://www.sk.ee/en/services/pricelist/certificate-validation-services
+* The usage of DigiDocService API is part of the Validity Confirmation Service and provided according to General Terms of Subscriber Agreement - https://sk.ee/upload/files/General_Terms_of_Subscriber_Agreement_3_0.pdf. The price list is available here https://www.sk.ee/en/services/pricelist/certificate-validation-services
 * The Mobile-ID REST API will be a new service and will have a separate price list which will be introduced soon.
 
 **Production**
