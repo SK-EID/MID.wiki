@@ -39,22 +39,29 @@ You can use test numbers which is identical to production setup.
 Certificates are issued by EID-SK 2016. EID-SK 2016 is issued by Root certificate EE Certification Centre Root CA. Both certificates are available from the SK repository - https://www.sk.ee/en/repository/certs/.
  
 Example of end-user's certificate's Subject Distinguished Name:
-C = LT
-CN = BUTKUS,MINDAUGAS,PNOLT- 37101010033
-GN = MINDUGAS
-SN = BUTKUS
-serialNumber = PNOLT-47101010033
-Serial Number (S) is certificate holder's personal identity code as specified in clause 5.1.3 of ETSI EN 319 412-1. Example: PNOLT- 47101010033
-There is no O and OU fields in the Subject.
 
-There is no CRL available for Mobile-ID certificates. To obtain the status info of the certificates you should use Online Certificate Status Protocol (OCSP).
+C = LT
+
+CN = BUTKUS,MINDAUGAS,PNOLT- 37101010033
+
+GN = MINDUGAS
+
+SN = BUTKUS
+
+serialNumber = PNOLT-47101010033
+
+Serial Number (S) is certificate holder's personal identity code as specified in clause 5.1.3 of ETSI EN 319 412-1. Example: PNOLT- 47101010033
+
+* There is no O and OU fields in the Subject.
+
+* There is no CRL available for Mobile-ID certificates. To obtain the status info of the certificates you should use Online Certificate Status Protocol (OCSP).
 
 Although for each end-user has generated 2 pair of certificates, the recommendation is always use ECC (Elliptic Curve Cryptography) certificates. There are some known limitations for ECC certificates ie old .DDOC signature format do not support ECC.
 
 **Pricing**
-* The usage of DigiDocService API is part of the Validity Confirmation Service and provided according to General Terms of Subscriber Agreement (https://sk.ee/upload/files/General_Terms_of_Subscriber_Agreement_3_0.pdf). 
+* The usage of DigiDocService API is part of the Validity Confirmation Service and provided according to General Terms of Subscriber Agreement - https://sk.ee/upload/files/General_Terms_of_Subscriber_Agreement_3_0.pdf. 
 * The price list is available here https://www.sk.ee/en/services/pricelist/certificate-validation-services
-The Mobile-ID REST API will be a new service and will have a separate price list which will be introduced soon.
+* The Mobile-ID REST API will be a new service and will have a separate price list which will be introduced soon.
 
 **Production**
 
