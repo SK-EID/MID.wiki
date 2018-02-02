@@ -14,7 +14,7 @@ One key pair uses RSA 2048 algorithm is in accordance with RFC 4055 and the othe
 
 Please plan your developments and testing in your information systems as soon as possible. 
 
-There are 2 options how to proceed:
+**There are 2 options how to proceed:**
 1. if you have not used SK' TSP services before we recommend the new Mobile-ID REST API; 
 2. if you're already using SK’s TSP services you have 2 options: keep using DigiDocService SOAP API or start using the new Mobile-ID REST API.
 
@@ -40,15 +40,15 @@ Certificates are issued by EID-SK 2016. EID-SK 2016 is issued by Root certificat
  
 Example of end-user's certificate's Subject Distinguished Name:
 
-C = LT
+_C = LT_
 
-CN = BUTKUS,MINDAUGAS,PNOLT- 37101010033
+_CN = BUTKUS,MINDAUGAS,PNOLT- 37101010033_
 
-GN = MINDUGAS
+_GN = MINDUGAS_
 
-SN = BUTKUS
+_SN = BUTKUS_
 
-serialNumber = PNOLT-47101010033
+_serialNumber = PNOLT-47101010033_
 
 Serial Number (S) is certificate holder's personal identity code as specified in clause 5.1.3 of ETSI EN 319 412-1. Example: PNOLT- 47101010033
 
