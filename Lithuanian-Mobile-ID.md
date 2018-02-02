@@ -28,6 +28,7 @@ Please use our demo environment to test the new REST API and also DigiDocService
 The usage of demo services is free of charge.  
 You can use test numbers which is identical to production setup.
 
+**Specifications**
 * Mobile-ID REST API [specification](https://github.com/SK-EID/MID)
 * Technical parameters available [here](https://github.com/SK-EID/MID/wiki/Environment-technical-parameters).
 * DigiDocService SOAP API [specification](http://sk-eid.github.io/dds-documentation/)
