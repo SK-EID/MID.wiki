@@ -1,7 +1,6 @@
 <div id="TOC">
 
 *   [DEMO parameters](#demo-parameters)
-*   [Test numbers for automated testing](#test-numbers-for-automated-testing)
 
 </div>
 
