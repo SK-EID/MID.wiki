@@ -21,11 +21,11 @@ CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,PNOLT-60001019906<br>
 ## Test numbers for automated testing
 |  Phone No | Person's ID | C | Description | Expected result | 
 |---|---|---|---|---|
-| +37200000766<br> +37000000766 | 60001019906 | EE<br>LT | 2 certificate pairs. ECC prime 256v1 and 2K RSA. For auhentication and signing BDOC ECC prime 256v1 key set is used and for signing DDOC files RSA 2048 key set | OK, async delay 7sec |
-| +37200000366<br>+37000000366 | 60001019928 | EE<br>LT |  Mobile-ID is not activated | NOT_MID_CLIENT (NOT_ACTIVE)|
-| +37200000266<br>+37000000266 | 60001019939 | EE<br>LT |  Mobile-ID user certificates are revoked or suspended | NOT_MID_CLIENT (REVOKED) |
-| +37207110066<br>+37007110066 | 60001019947 | EE<br>LT |  Sending authentication request to phone failed | DELIVERY_ERROR |
-| +37201100266<br>+37001100266 | 60001019950 | EE<br>LT |  User cancelled authentication | USER_CANCELLED |
-| +37200000666<br>+37000000666 | 60001019961 | EE<br>LT |  Service techical error | SIGNATURE_HASH_MISMATCH |
-| +37201200266<br>+37001200266 | 60001019972 | EE<br>LT |  SIM application error | SIM_ERROR |
-| +37213100266<br>+37013100266 | 60001019983 | EE<br>LT |  Phone is not in coverage area | PHONE_ABSENT |
+| +37200000766<br> +37060000766 | 60001019906 | EE<br>LT | 2 certificate pairs. ECC prime 256v1 and 2K RSA. For auhentication and signing BDOC ECC prime 256v1 key set is used and for signing DDOC files RSA 2048 key set | OK, async delay 7sec |
+| +37200000366<br>+37060000366 | 60001019928 | EE<br>LT |  Mobile-ID is not activated | NOT_MID_CLIENT (NOT_ACTIVE)|
+| +37200000266<br>+37060000266 | 60001019939 | EE<br>LT |  Mobile-ID user certificates are revoked or suspended | NOT_MID_CLIENT (REVOKED) |
+| +37207110066<br>+37067110066 | 60001019947 | EE<br>LT |  Sending authentication request to phone failed | DELIVERY_ERROR |
+| +37201100266<br>+37061100266 | 60001019950 | EE<br>LT |  User cancelled authentication | USER_CANCELLED |
+| +37200000666<br>+37060000666 | 60001019961 | EE<br>LT |  Service techical error | SIGNATURE_HASH_MISMATCH |
+| +37201200266<br>+37061200266 | 60001019972 | EE<br>LT |  SIM application error | SIM_ERROR |
+| +37213100266<br>+37063100266 | 60001019983 | EE<br>LT |  Phone is not in coverage area | PHONE_ABSENT |
