@@ -8,6 +8,8 @@ MID REST interface offers the entry point for Mobile-ID authentication and signi
 
 SK has a plan to launch new Mobile-ID API Q2 2019 in production and start migrating TSPs and e-services providers to new Mobile-ID REST API during 2019. Please take it into account when planning changes in your infrastructure in 2019.
 
+Access to production contact sales@sk.ee.
+
 REST API also supports Estonian Mobile-ID and new and old Lithuanian Mobile-ID. 
 
 Technical support: support@sk.ee
