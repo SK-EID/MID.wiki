@@ -11,6 +11,6 @@ SK has a plan to launch new Mobile-ID API Q2 2019 in production and start migrat
 
 Access to production contact sales@sk.ee.
 
-REST API also supports Estonian Mobile-ID and new and old Lithuanian Mobile-ID. 
+REST API also supports Estonian Mobile-ID and Lithuanian Mobile-ID. 
 
 Technical support: support@sk.ee
