@@ -20,3 +20,13 @@ Changelog for [MID REST API](https://github.com/SK-EID/MID)
 
 * Fixed bug where status request stopped after receiving request failed error and didn't retry
 
+## Version 5.2.1
+
+* Improved logging capabilities
+* New feature added - Spring Boot Admin
+* Oracle client upgrade to version 19c (19.3)
+* More services moved away from database to properties file
+* Several quality of service improvements
+* Bug fixes
+
+
