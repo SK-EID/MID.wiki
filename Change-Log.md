@@ -29,4 +29,7 @@ Changelog for [MID REST API](https://github.com/SK-EID/MID)
 * Several quality of service improvements
 * Bug fixes
 
+## Version 5.2.2
 
+* Bug fixes
+* Quality of service improvements
