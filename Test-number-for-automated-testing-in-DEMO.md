@@ -20,7 +20,7 @@ CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,PNOLT-60001019906<br>
 ## Test numbers for automated testing
 |  Phone No | Person's ID | C | Description | Expected result | 
 |---|---|---|---|---|
-| +37200000766<br>+37060000666 | 60001019906<br>50001018865 | EE<br>LT | 2 certificate pairs. ECC prime 256v1 and 2K RSA.  Always EC certificate is selected for authentication and signing. | OK, async delay 7sec |
+| +37200000766<br>+37060000666 | 60001019906<br>50001018865 | EE<br>LT | 2 certificate pairs. ECC prime 256v1 and 2K RSA.  Always ECC prime 256v1 certificate is selected for authentication and signing. | OK, async delay 7sec |
 | +37200000566|60001018800 | EE | Certificates with new profile (serialNumber contains PNOEE prefix). <br>Removed O and OU fields from subject. <br>New Mobile-ID certificate profile will be active from 05.06.2019 | OK, async delay 5sec |
 | +37200000266<br>+37060000266| 60001019939<br>50001018832 | EE<br>LT |  Mobile-ID user has no active certificates | NOT_MID_CLIENT |
 | +37207110066<br>+37067110066| 60001019947<br>50001018843 | EE<br>LT |  Sending authentication request to phone failed | DELIVERY_ERROR |
