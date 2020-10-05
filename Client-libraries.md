@@ -5,5 +5,4 @@ Available examples:
 4. [Mobile-ID PHP demo application](https://github.com/SK-EID/mid-rest-php-demo)
 
 3rd party libraries/applications:
-* [Mobile-ID RUBY client - github](https://github.com/gitlabeu/mobile_id)
-* [Mobile-ID RUBY client - rubygems](https://rubygems.org/gems/mobile_id)
+* Ruby client for mobile-ID authentication ([github](https://github.com/gitlabeu/mobile_id) ; [rubygems](https://rubygems.org/gems/mobile_id))
