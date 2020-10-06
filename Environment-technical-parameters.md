@@ -19,7 +19,7 @@ Access to production contact sales@sk.ee
 |---|---|---|
 |  ESTEID-2015  | 45 48 09 0B 87 9C EF 21 56 72 AC D3 DE 6C 1B 5B  |  [ESTEID-2015](https://www.skidsolutions.eu/upload/files/ESTEID-SK_2015.pem.crt)|
 |  EID-2016  | 3B 80 3A 6B 69 C1 2A 8C 57 C5 50 05 31 1B C4 DA  |  [EID-2016](https://www.skidsolutions.eu/upload/files/EID-SK_2016.pem.crt)|
-|  RCSC IssuingCA 2017  | 57 73 F8 82 61 26 7C EB 00 00 00 00 00 02  |  [RCSC IssuingCA 2017](https://www.registrucentras.lt/bylos/dokumentai/rcsc/root_certificates.zip ) (Take only 'RCSC IssuingCA.cer' from package)|
+|  RCSC IssuingCA  | 57 73 F8 82 61 26 7C EB 00 00 00 00 00 02  |  [RCSC IssuingCA 2017](https://www.registrucentras.lt/bylos/dokumentai/rcsc/root_certificates.zip ) (Take only 'RCSC IssuingCA.cer' from package)|
 
 # DEMO
 ## DEMO Parameters
