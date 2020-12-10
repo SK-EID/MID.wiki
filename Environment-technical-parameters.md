@@ -38,7 +38,3 @@ Access to production contact sales@sk.ee
 
 ## Testing
 You can use test number for automated testing, available [here](https://github.com/SK-EID/MID/wiki/Test-number-for-automated-testing-in-DEMO)
-
-You can also use your real Mobile-ID in DEMO environment if You previously register the real Mobile-ID certificates in the TEST service database at https://demo.sk.ee/MIDCertsReg/
-In this case You also need to add LIVE trusted certificates to trust store.
-
