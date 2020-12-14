@@ -1,6 +1,6 @@
 Here you can find credentials for automated testing (authentication or digital signing) in demo environment.
 
-Use these phone numbers to get different responses from the service, depending on the usage situation.
+Use these personal codes and phone numbers to get different responses from the service, depending on the usage situation.
 
 * Certificates related to EE test-numbers are issued from TEST of ESTEID-SK 2015 certification authority (CA) and LT test-numbers are issued by TEST of EID-SK 2016.
 
