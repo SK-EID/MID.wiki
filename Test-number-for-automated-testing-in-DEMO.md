@@ -28,7 +28,7 @@ CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,PNOLT-60001019906<br>
 | +37200000666<br>+37060000766| 60001019961<br>50001018800 | EE<br>LT |  Created signature is not valid | SIGNATURE_HASH_MISMATCH |
 | +37201200266<br>+37061200266| 60001019972<br>50001018876 | EE<br>LT |  SIM application error | SIM_ERROR |
 | +37213100266<br>+37063100266| 60001019983<br>50001018887 | EE<br>LT |  Phone is not in coverage area | PHONE_ABSENT |
-| +37066000266| 50001018908| LT |  User does not react  | TIMEOUT |
+| +37266000266<br>+37066000266| 50001018908<br>50001018908| EE<br>LT |  User does not react  | TIMEOUT |
 | +37200001566 | 39901019992 | EE | 1 pair of RSA certificates. | OK, async delay 15sec |
 | +37200001466 | 45001019980 | EE | MID user is over 21 years old. | OK, async delay 14sec |
 | +37200001366 | 61001019985 | EE | MID user is under 18 years old. | OK, async delay 13sec |
