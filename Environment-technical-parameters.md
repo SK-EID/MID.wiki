@@ -35,7 +35,7 @@ Access to production contact sales@sk.ee
 |---|---|---|---|
 |  TEST of ESTEID-SK 2015  | 1036FD802662E0F75673B22835521BB1  |  [TEST of ESTEID-SK 2015](https://www.sk.ee/upload/files/TEST_of_ESTEID-SK_2015.pem.crt)| Mobile-ID service in Estonia |
 |  TEST of EID-SK 2016  | 52408FE64F2BE7D457C56CDF6F1F86B2  |  [TEST of EID-SK 2016](https://www.sk.ee/upload/files/TEST_of_EID-SK_2016.pem.crt)| Mobile-ID service in Estonia |
-|  tsp.demo.sk.ee  | 039C5B89413EC9DB00977DFF5EC6CB50  |  [tsp.demo.sk.ee](https://www.skidsolutions.eu/upload/files/tsp_demo_sk_ee.pem.cer)| TLS certificate |
+|  tsp.demo.sk.ee  | 06539027C38A3A1F1B0CF6BA759A9D82  |  [tsp.demo.sk.ee](https://www.skidsolutions.eu/upload/files/tsp_demo_sk_ee.pem.cer)| TLS certificate |
 
 ## Testing
 You can use test number for automated testing, available [here](https://github.com/SK-EID/MID/wiki/Test-number-for-automated-testing-in-DEMO)
