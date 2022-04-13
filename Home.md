@@ -9,9 +9,6 @@ MID REST interface offers the entry point for Mobile-ID authentication and signi
 2. [Environment technical parameters](https://github.com/SK-EID/MID/wiki/Environment-technical-parameters)
 3. [Test numbers for DEMO](https://github.com/SK-EID/MID/wiki/Test-number-for-automated-testing-in-DEMO)
 
-New REST API will replace DigiDocService web service during 2020. All new e-services that wish to enable their customers to use Mobile-ID for authentication and signing will have to integrate their e-service or application with Mobile-ID’s REST API service starting from June 2019.
-
-
 Access to production contact sales@sk.ee.
 
 REST API also supports Estonian Mobile-ID and Lithuanian Mobile-ID. 
