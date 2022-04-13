@@ -18,7 +18,7 @@ Access to production contact sales@sk.ee
 |  Distinguished name | Serial Number |  Download | Comment |
 |---|---|---|---|
 |  ESTEID-2015  | 4548090B879CEF215672ACD3DE6C1B5B  |  [ESTEID-2015](https://www.skidsolutions.eu/upload/files/ESTEID-SK_2015.pem.crt)| Mobile-ID service in Estonia|
-|  EID-2016  | 3B803A6B69C12A8C57C55005311BC4DA  |  [EID-2016](https://www.skidsolutions.eu/upload/files/EID-SK_2016.pem.crt)| Mobile-ID service in Estonia (starting from 02.07.2022) and in Lithuania |
+|  EID-SK 2016  | 3B803A6B69C12A8C57C55005311BC4DA  |  [EID-SK 2016](https://www.skidsolutions.eu/upload/files/EID-SK_2016.pem.crt)| Mobile-ID service in Estonia (starting from 02.07.2022) and in Lithuania |
 |  RCSC IssuingCA  | 5773F88261267CEB000000000002  |  [RCSC IssuingCA 2017](https://www.registrucentras.lt/bylos/dokumentai/rcsc/root_certificates.zip ) (Take only 'RCSC IssuingCA.cer' from package)| Mobile-ID service in Lithuania |
 
 # DEMO
