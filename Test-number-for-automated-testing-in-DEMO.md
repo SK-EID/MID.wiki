@@ -2,7 +2,7 @@ Here you can find credentials for automated testing (authentication or digital s
 
 Use these personal codes and phone numbers to get different responses from the service, depending on the usage situation.
 
-* Certificates related to EE test-numbers are issued from TEST of ESTEID-SK 2015 certification authority (CA) and LT test-numbers are issued by TEST of EID-SK 2016.
+* Certificates related to EE test-numbers are issued from TEST of ESTEID-SK 2015 and TEST of EID-SK 2016 (in production starting 2.07.2022) certification authority (CA) and LT test-numbers are issued by TEST of EID-SK 2016.
 
 * Certificate Data for EE test-numbers (serial number is different for each number)<br>
 SERIALNUMBER = 60001019906<br>
