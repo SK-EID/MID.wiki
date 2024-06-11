@@ -2,13 +2,18 @@ Here you can find credentials for automated testing (authentication or digital s
 
 Use these personal codes and phone numbers to get different responses from the service, depending on the usage situation.
 
-* Certificates related to EE test-numbers are issued from TEST of ESTEID-SK 2015, TEST of EID-SK 2016 or TEST of SK ID Solutions EID-Q 2021E certification authority (CA) and LT test-numbers are issued by TEST of EID-SK 2016 or TEST of SK ID Solutions EID-Q 2021E.
+* Certificates related to EE test-numbers are issued by TEST of ESTEID-SK 2015, TEST of EID-SK 2016 or TEST of SK ID Solutions EID-Q 2021E certification authority (CA) and LT test-numbers are issued by TEST of EID-SK 2016 or TEST of SK ID Solutions EID-Q 2021E.
 
-* Certificate Data for EE test-numbers (serial number is different for each number)<br>
+* Certificate Data for EE test-numbers (serial number is different for each number) issued by "TEST of ESTEID-SK 2015"<br>
 SERIALNUMBER = PNOEE-60001019906<br>
 G = MARY ÄNN<br>
 SN = O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
 CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,60001019906<br>
+* Certificate Data for EE test-numbers issued by "TEST of EID-SK 2016" or "TEST of SK ID Solutions EID-Q 2021E"<br>
+SERIALNUMBER = PNOEE-51307149560<br>
+G = MARY ÄNN<br>
+SN = O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
+CN = MARY ÄNN,O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
 * Certificate Data for LT test-numbers (serial number is different for each number)<br>
 SERIALNUMBER = PNOLT-60001019906<br>
 G = MARY ÄNN<br>
