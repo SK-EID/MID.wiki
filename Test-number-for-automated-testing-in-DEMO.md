@@ -4,12 +4,12 @@ Use these personal codes and phone numbers to get different responses from the s
 
 * Certificates related to EE test-numbers are issued by TEST of ESTEID-SK 2015, TEST of EID-SK 2016 or TEST of SK ID Solutions EID-Q 2021E certification authority (CA) and LT test-numbers are issued by TEST of EID-SK 2016 or TEST of SK ID Solutions EID-Q 2021E.
 
-* Certificate Data for EE test-numbers (serial number is different for each number) issued by "TEST of ESTEID-SK 2015"<br>
+* Certificate Data for EE test-numbers (serial number is different for each number) issued by "__****TEST of ESTEID-SK 2015****__"<br>
 SERIALNUMBER = PNOEE-60001019906<br>
 G = MARY ÄNN<br>
 SN = O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
 CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,60001019906<br>
-* Certificate Data for EE test-numbers issued by "TEST of EID-SK 2016" or "TEST of SK ID Solutions EID-Q 2021E"<br>
+* Certificate Data for EE test-numbers issued by "__****TEST of EID-SK 2016****__" or "__****TEST of SK ID Solutions EID-Q 2021E****__"<br>
 SERIALNUMBER = PNOEE-51307149560<br>
 G = MARY ÄNN<br>
 SN = O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
