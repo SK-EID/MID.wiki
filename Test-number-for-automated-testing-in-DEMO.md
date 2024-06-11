@@ -14,7 +14,7 @@ SERIALNUMBER = PNOEE-51307149560<br>
 G = MARY ÄNN<br>
 SN = O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
 CN = MARY ÄNN,O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
-* Certificate Data for LT test-numbers (serial number is different for each number)<br>
+* Certificate Data for LT test-numbers (serial number is different for each number) issued by "****TEST of EID-SK 2016****" or "****TEST of SK ID Solutions EID-Q 2021E****"<br>
 SERIALNUMBER = PNOLT-60001019906<br>
 G = MARY ÄNN<br>
 SN = O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
@@ -25,7 +25,7 @@ CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,PNOLT-60001019906<br>
 ## Test numbers for automated testing
 |  Phone No | Person's ID | C | Description | Expected result | 
 |---|---|---|---|---|
-| +37269930366 | 51307149560 | EE | Mobile-ID has been issued under the certificate chain: "TEST of SK ID Solutions EID-Q 2021E" | OK, when trusting the "TEST of SK ID Solutions EID-Q 2021E" is configured. |
+| +37269930366<br />+37069930366 | 51307149560<br>60706225732 | EE<br>LT | Mobile-ID has been issued under the certificate chain: "TEST of SK ID Solutions EID-Q 2021E" | OK, when trusting the "TEST of SK ID Solutions EID-Q 2021E" is configured. |
 | +37268000769<br />+37258000769 | 60001017869 | EE | Mobile-ID has been issued under the certificate chain: "TEST of EID-SK 2016" | OK, when trusting the "TEST of EID-SK 2016" is configured. |
 | +37200000766<br>+37060000666 | 60001019906<br>50001018865 | EE<br>LT | 2 certificate pairs. ECC prime 256v1 and 2K RSA.  Always ECC prime 256v1 certificate is selected for authentication and signing. | OK, async delay 7sec |
 | +37200000566|60001018800 | EE | Certificates with new profile (serialNumber contains PNOEE prefix). <br>Removed O and OU fields from subject. <br>New Mobile-ID certificate profile will be active from 05.06.2019 | OK, async delay 5sec |
