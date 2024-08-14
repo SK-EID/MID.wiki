@@ -20,8 +20,6 @@ G = MARY ÄNN<br>
 SN = O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
 CN = MARY ÄNN,O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
 
-* OCSP response is signed with TEST of SK OCSP RESPONDER 2011 certificate. 
-
 ## Test numbers for automated testing
 |  Phone No | Person's ID | C | Description | Expected result | 
 |---|---|---|---|---|
