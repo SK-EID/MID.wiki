@@ -14,7 +14,6 @@ SERIALNUMBER = PNOEE-51307149560<br>
 G = MARY ÄNN<br>
 SN = O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
 CN = MARY ÄNN,O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
-<br>
 ****NB!**** EE Mobile-IDs issued between 12.08.2024-13.11.2024 have the following CN field structure:<br>
 CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,60001019906<br>
 * Certificate Data for **LT test-numbers** (serial number is different for each number) issued by "****TEST of EID-SK 2016****" or "****TEST of SK ID Solutions EID-Q 2021E****"<br>
@@ -22,7 +21,6 @@ SERIALNUMBER = PNOLT-60001019906<br>
 G = MARY ÄNN<br>
 SN = O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
 CN = MARY ÄNN,O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
-<br>
 ****NB!**** LT Mobile-IDs issued between 01.10.2024-13.11.2024 have the following CN field structure:<br>
 CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,60001019906<br>
 
