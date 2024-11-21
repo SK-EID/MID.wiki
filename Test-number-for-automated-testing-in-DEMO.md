@@ -3,7 +3,7 @@ Here you can find credentials for automated testing (authentication or digital s
 Use these personal codes and phone numbers to get different responses from the service, depending on the usage situation.
 
 * Certificates related to EE test-numbers are issued by TEST of ESTEID-SK 2015, TEST of EID-SK 2016 or TEST of SK ID Solutions EID-Q 2021E certification authority (CA) and LT test-numbers are issued by TEST of EID-SK 2016 or TEST of SK ID Solutions EID-Q 2021E.
-## Personal data structure overview that is located on the Subject field
+## Personal data structure overview that is located on the certificate´s Subject field
 * Certificate Data for **EE test-numbers** (serial number is different for each number) issued by "****TEST of ESTEID-SK 2015****"<br>
 SERIALNUMBER = PNOEE-60001019906<br>
 G = MARY ÄNN<br>
