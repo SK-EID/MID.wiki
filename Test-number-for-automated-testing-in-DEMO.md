@@ -40,16 +40,16 @@ CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,60001019906<br>
 | +37266000266<br>+37066000266| 50001018908<br>50001018908| EE<br>LT |  User does not react  | TIMEOUT |
 | +37200001566 | 39901019992 | EE | 1 pair of RSA certificates. | OK, async delay 15sec |
 | |||**Some additional numbers for positive flow**|
-| +37259100366<br>+37059100366 | 60001017716<br>60001017716 | EE<br>LT | MID user is over 20 years old. | OK, async delay 3sec |
-| +37259200366<br>+37059200366 | 60001017727<br>60001017727 | EE<br>LT | MID user is over 20 years old. | OK, async delay 3sec |
-| +37259300366<br>+37059300366 | 60001017738<br>60001017738 | EE<br>LT | MID user is over 20 years old. | OK, async delay 3sec |
-| +37259400366 | 60001017749 | EE | MID user is over 20 years old. | OK, async delay 3sec |
-| +37259500366 | 60001017754 | EE | MID user is over 20 years old. | OK, async delay 3sec |
-| +37259600366 | 60001017760 | EE | MID user is over 20 years old. | OK, async delay 3sec |
-| +37259700366 | 60001017771 | EE | MID user is over 20 years old. | OK, async delay 3sec |
-| +37259800366 | 60001017782 | EE | MID user is over 20 years old. | OK, async delay 3sec |
-| +37259900366 | 60001017793 | EE | MID user is over 20 years old. | OK, async delay 3sec |
-| +37259000366 | 60001017705 | EE | MID user is over 20 years old. | OK, async delay 3sec |
+| ~~+37259100366<br>+37059100366~~ | ~~60001017716<br>60001017716~~ | EE<br>LT | MID user is over 20 years old. | OK, async delay 3sec |
+| ~~+37259200366<br>+37059200366~~ | ~~60001017727<br>60001017727~~ | EE<br>LT | MID user is over 20 years old. | OK, async delay 3sec |
+| ~~+37259300366<br>+37059300366~~ | ~~60001017738<br>60001017738~~ | EE<br>LT | MID user is over 20 years old. | OK, async delay 3sec |
+| ~~+37259400366~~ | ~~60001017749~~ | EE | MID user is over 20 years old. | OK, async delay 3sec |
+| ~~+37259500366~~ | ~~60001017754~~ | EE | MID user is over 20 years old. | OK, async delay 3sec |
+| ~~+37259600366~~ | ~~60001017760~~ | EE | MID user is over 20 years old. | OK, async delay 3sec |
+| ~~+37259700366~~ | ~~60001017771~~ | EE | MID user is over 20 years old. | OK, async delay 3sec |
+| ~~+37259800366~~ | ~~60001017782~~ | EE | MID user is over 20 years old. | OK, async delay 3sec |
+| ~~+37259900366~~ | ~~60001017793~~ | EE | MID user is over 20 years old. | OK, async delay 3sec |
+| ~~+37259000366~~ | ~~60001017705~~ | EE | MID user is over 20 years old. | OK, async delay 3sec |
 | +37268100366<br>+37068100366 | 51501017710<br>51501017710| EE<br>LT | MID user is under 18 years old. | OK, async delay 3sec |
 | +37268200366<br>+37068200366 | 51501017721<br>51501017721| EE<br>LT | MID user is under 18 years old. | OK, async delay 3sec |
 | +37268300366<br>+37068300366 | 51501017732<br>51501017732| EE<br>LT | MID user is under 18 years old. | OK, async delay 3sec |
