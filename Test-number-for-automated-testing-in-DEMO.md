@@ -50,8 +50,8 @@ CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,60001019906<br>
 | +37259800366 | 60001017782 | EE | MID user is over 20 years old. | OK, async delay 3sec |
 | +37259900366 | 60001017793 | EE | MID user is over 20 years old. | OK, async delay 3sec |
 | +37259000366 | 60001017705 | EE | MID user is over 20 years old. | OK, async delay 3sec |
-| ~~+37268100366~~<br>+37068100366 | ~~51501017710~~<br>51501017710| EE<br>LT | MID user is under 18 years old. | OK, async delay 3sec |
-| ~~+37268200366~~<br>+37068200366 | ~~51501017721~~<br>51501017721| EE<br>LT | MID user is under 18 years old. | OK, async delay 3sec |
-| ~~+37268300366~~<br>+37068300366 | ~~51501017732~~<br>51501017732| EE<br>LT | MID user is under 18 years old. | OK, async delay 3sec |
-| ~~+37268400366~~ | ~~51501017743~~ | EE | MID user is under 18 years old. | OK, async delay 3sec |
-| ~~+37268500366~~ | ~~51501017754~~ | EE | MID user is under 18 years old. | OK, async delay 3sec |
+| +37268100366<br>+37068100366 | 51501017710<br>51501017710| EE<br>LT | MID user is under 18 years old. | OK, async delay 3sec |
+| +37268200366<br>+37068200366 | 51501017721<br>51501017721| EE<br>LT | MID user is under 18 years old. | OK, async delay 3sec |
+| +37268300366<br>+37068300366 | 51501017732<br>51501017732| EE<br>LT | MID user is under 18 years old. | OK, async delay 3sec |
+| +37268400366 | 51501017743 | EE | MID user is under 18 years old. | OK, async delay 3sec |
+| +37268500366 | 51501017754 | EE | MID user is under 18 years old. | OK, async delay 3sec |
